@@ -37,5 +37,5 @@ Repositori ini berisi dokumentasi, skema perancangan, dan skrip konfigurasi untu
     └── Router
     └── Switch
 ├── 📁 SOFTWARE/
-└── 📄 README.md                        
+├── 📄 README.md                        
 ``
