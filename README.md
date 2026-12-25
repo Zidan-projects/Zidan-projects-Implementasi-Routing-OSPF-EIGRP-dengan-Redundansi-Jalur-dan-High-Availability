@@ -31,8 +31,8 @@ Repositori ini berisi dokumentasi, skema perancangan, dan skrip konfigurasi untu
 
 ```text
 ├── 📁 topology/
-│   └── topologi cisco.png            # Gambar diagram arsitektur jaringan
+│   └── topologi cisco.png          
 ├── 📁 CONFIGURATION/
 ├── 📁 SOFTWARE/
-└── 📄 README.md                        # Dokumentasi utama repositori (file ini)
+└── 📄 README.md                        
 ``
