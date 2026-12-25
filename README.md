@@ -31,8 +31,11 @@ Repositori ini berisi dokumentasi, skema perancangan, dan skrip konfigurasi untu
 
 ```text
 ├── 📁 topology/
-│   └── topologi cisco.png          
+    └── topologi cisco.png
+    └── projek cisco.pkt
 ├── 📁 CONFIGURATION/
+    └── Router
+    └── Switch
 ├── 📁 SOFTWARE/
 └── 📄 README.md                        
 ``
